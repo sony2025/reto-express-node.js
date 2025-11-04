@@ -1,0 +1,26 @@
+{
+  "name": "reto-express-nodejs",
+  "version": "1.0.0",
+  "description": "API REST con Express.js para gestión de usuarios - Reto de Node.js",
+  "main": "express.js",
+  "scripts": {
+    "start": "node express.js",
+    "dev": "node express.js"
+  },
+  "keywords": [
+    "express",
+    "nodejs",
+    "api",
+    "rest",
+    "crud",
+    "javascript"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
